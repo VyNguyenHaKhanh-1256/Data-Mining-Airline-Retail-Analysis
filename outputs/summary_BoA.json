@@ -1,0 +1,215 @@
+{
+  "stats_before_A": {
+    "so_dong": 1753248,
+    "ty_le_huy_pct": 1.7343,
+    "ty_le_chuyen_huong_pct": 0.2606,
+    "ty_le_tre_15p_pct": 18.3208,
+    "arr_delay_mean": 3.6307,
+    "dep_delay_mean": 9.6507,
+    "so_hang_unique": 56
+  },
+  "stats_after_A": {
+    "so_dong": 1745388,
+    "ty_le_huy_pct": 1.7373,
+    "ty_le_chuyen_huong_pct": 0.2607,
+    "ty_le_tre_15p_pct": 18.6077,
+    "arr_delay_mean": 4.3671,
+    "dep_delay_mean": 9.3562,
+    "so_hang_unique": 14
+  },
+  "c1_models": [
+    {
+      "Mo_hinh": "Baseline (Tỷ lệ nền Train)",
+      "Val_ROC_AUC": 0.5,
+      "Val_PR_AUC": 0.1292786932639491,
+      "Test_ROC_AUC": 0.5,
+      "Test_PR_AUC": 0.16057145018247831
+    },
+    {
+      "Mo_hinh": "Logistic Regression",
+      "Val_ROC_AUC": 0.6356619062370827,
+      "Val_PR_AUC": 0.19497542620682629,
+      "Test_ROC_AUC": 0.5973348173714972,
+      "Test_PR_AUC": 0.20844864448204423
+    },
+    {
+      "Mo_hinh": "HistGradientBoosting",
+      "Val_ROC_AUC": 0.6389511014144243,
+      "Val_PR_AUC": 0.1930923057116547,
+      "Test_ROC_AUC": 0.588759173355721,
+      "Test_PR_AUC": 0.2052927260311396
+    },
+    {
+      "Mo_hinh": "LightGBM",
+      "Val_ROC_AUC": 0.6391622030356983,
+      "Val_PR_AUC": 0.19284323698758069,
+      "Test_ROC_AUC": 0.5891957352837931,
+      "Test_PR_AUC": 0.20592098627575708
+    }
+  ],
+  "c1_best_model": "LightGBM",
+  "c1_optimal_threshold": 0.44,
+  "c1_cost_comparison": [
+    {
+      "Chien_luoc": "LightGBM (ngưỡng t*=0.44)",
+      "thresh": 0.44,
+      "tn": 348708,
+      "fp": 6424,
+      "fn": 65586,
+      "tp": 2346,
+      "cost": 203182.0,
+      "cost_per_1k": 480.2630334890229,
+      "precision": 0.26750285062713797,
+      "recall": 0.03453453453453453,
+      "Tre_that_tren_1000_canh_bao": 267.5
+    },
+    {
+      "Chien_luoc": "Không cảnh báo (luôn dự báo 0)",
+      "thresh": 0.5,
+      "tn": 355132,
+      "fp": 0,
+      "fn": 67932,
+      "tp": 0,
+      "cost": 203796.0,
+      "cost_per_1k": 481.7143505474349,
+      "precision": 0.0,
+      "recall": 0.0,
+      "Tre_that_tren_1000_canh_bao": 0.0
+    },
+    {
+      "Chien_luoc": "Cảnh báo tất cả (luôn dự báo 1)",
+      "thresh": 0.5,
+      "tn": 0,
+      "fp": 355132,
+      "fn": 0,
+      "tp": 67932,
+      "cost": 355132.0,
+      "cost_per_1k": 839.4285498175217,
+      "precision": 0.16057145018247831,
+      "recall": 1.0,
+      "Tre_that_tren_1000_canh_bao": 160.6
+    }
+  ],
+  "c1_top_features": [
+    {
+      "Feature": "AIRLINE",
+      "Importance_mean": 0.02091147042618833,
+      "Importance_std": 0.000999484728650705
+    },
+    {
+      "Feature": "TE_ROUTE",
+      "Importance_mean": 0.01805604065622508,
+      "Importance_std": 0.001553652238532508
+    },
+    {
+      "Feature": "DEP_HOUR",
+      "Importance_mean": 0.017553056411473533,
+      "Importance_std": 0.001122193771062394
+    },
+    {
+      "Feature": "DEP_HOUR_SIN",
+      "Importance_mean": 0.013651923151063805,
+      "Importance_std": 0.0009746540314204753
+    },
+    {
+      "Feature": "ARR_HOUR",
+      "Importance_mean": 0.00931370856473257,
+      "Importance_std": 0.000935848136393158
+    },
+    {
+      "Feature": "TE_DESTINATION_AIRPORT",
+      "Importance_mean": 0.0018034074398285195,
+      "Importance_std": 0.00024220472889170346
+    },
+    {
+      "Feature": "AVG_SPEED_SCHED",
+      "Importance_mean": 0.0017989520130687665,
+      "Importance_std": 0.0005282416532195574
+    },
+    {
+      "Feature": "TE_ORIGIN_AIRPORT",
+      "Importance_mean": 0.001685571672450048,
+      "Importance_std": 0.0001965807175980496
+    },
+    {
+      "Feature": "DAY_OF_WEEK",
+      "Importance_mean": 0.0015495802943318094,
+      "Importance_std": 0.0002242611298419401
+    },
+    {
+      "Feature": "DEP_HOUR_COS",
+      "Importance_mean": 0.0008057851611730449,
+      "Importance_std": 0.0001820292099640421
+    }
+  ],
+  "c2_top5_anomalies": [
+    {
+      "ORIGIN_AIRPORT": "DTW",
+      "CITY": "Detroit",
+      "STATE": "MI",
+      "FL_DATE": "2015-02-01",
+      "n_flights": 66,
+      "cancel_rate": 0.2727272727272727,
+      "mean_dep_delay": 40.541666666666664,
+      "delay15_rate": 0.8043478260869565,
+      "iso_score": 0.09355596485394857,
+      "lof_score": 1.4803996525712435
+    },
+    {
+      "ORIGIN_AIRPORT": "PHX",
+      "CITY": "Phoenix",
+      "STATE": "AZ",
+      "FL_DATE": "2015-02-01",
+      "n_flights": 119,
+      "cancel_rate": 0.14285714285714285,
+      "mean_dep_delay": 64.57843137254902,
+      "delay15_rate": 0.693069306930693,
+      "iso_score": 0.09199687932762368,
+      "lof_score": 1.7743362756701844
+    },
+    {
+      "ORIGIN_AIRPORT": "MDW",
+      "CITY": "Chicago",
+      "STATE": "IL",
+      "FL_DATE": "2015-02-01",
+      "n_flights": 50,
+      "cancel_rate": 0.92,
+      "mean_dep_delay": 103.75,
+      "delay15_rate": 0.75,
+      "iso_score": 0.0897820496680829,
+      "lof_score": 1.3752881974524331
+    },
+    {
+      "ORIGIN_AIRPORT": "PHL",
+      "CITY": "Philadelphia",
+      "STATE": "PA",
+      "FL_DATE": "2015-03-05",
+      "n_flights": 71,
+      "cancel_rate": 0.5915492957746479,
+      "mean_dep_delay": 75.86206896551724,
+      "delay15_rate": 0.9655172413793104,
+      "iso_score": 0.07947961259922431,
+      "lof_score": 1.1856147314386225
+    },
+    {
+      "ORIGIN_AIRPORT": "BNA",
+      "CITY": "Nashville",
+      "STATE": "TN",
+      "FL_DATE": "2015-02-17",
+      "n_flights": 44,
+      "cancel_rate": 0.6363636363636364,
+      "mean_dep_delay": 84.3125,
+      "delay15_rate": 0.75,
+      "iso_score": 0.0681568316473502,
+      "lof_score": 1.2538507846596416
+    }
+  ],
+  "open_simpson": {
+    "a1": "OO",
+    "a2": "US",
+    "r1_pct": 18.67,
+    "r2_pct": 18.91,
+    "n_shared_airports": 10,
+    "pct_reversed": 90.0
+  }
+}

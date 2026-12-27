@@ -1,0 +1,6 @@
+﻿San_bay,Thanh_pho,Ngay,So_chuyen,Trung_vi_ngay,Ty_le_huy_pct,Tre_TB_phut,Ly_do_huy,Ket_luan
+DTW,"Detroit, MI",2015-02-01,66,97.0,27.3,40.5,"{'B': 14, 'C': 2, 'A': 1}",Sự cố vận hành thật (Tắc nghẽn dây chuyền/Không lưu)
+PHX,"Phoenix, AZ",2015-02-01,119,135.0,14.3,64.6,"{'B': 8, 'A': 7, 'C': 2}",Sự cố vận hành thật (Bão tuyết/Thời tiết xấu mùa đông Q1)
+MDW,"Chicago, IL",2015-02-01,50,71.0,92.0,103.8,{'B': 46},Sự cố vận hành thật (Bão tuyết/Thời tiết xấu mùa đông Q1)
+PHL,"Philadelphia, PA",2015-03-05,71,57.0,59.2,75.9,"{'B': 41, 'A': 1}",Sự cố vận hành thật (Bão tuyết/Thời tiết xấu mùa đông Q1)
+BNA,"Nashville, TN",2015-02-17,44,42.0,63.6,84.3,"{'B': 27, 'A': 1}",Sự cố vận hành thật (Bão tuyết/Thời tiết xấu mùa đông Q1)

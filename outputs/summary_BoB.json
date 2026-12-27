@@ -1,0 +1,219 @@
+{
+  "stats_before_B": {
+    "so_dong": 1484316,
+    "so_gio": 155423,
+    "so_ho": 2470,
+    "so_mat_hang_prod": 68509,
+    "tong_doanh_thu_usd": 5418640.38
+  },
+  "stats_after_B": {
+    "so_dong": 1472920,
+    "so_gio": 154941,
+    "so_ho": 2470,
+    "so_mat_hang_prod": 68189,
+    "tong_doanh_thu_usd": 4815064.69
+  },
+  "c3_k_chosen": 4,
+  "c3_algo_comparison": [
+    {
+      "Thuat_toan": "K-Means",
+      "Silhouette": 0.26775741751969834,
+      "Davies_Bouldin": 1.2585363166224734,
+      "Calinski_Harabasz": 1107.5457405521965
+    },
+    {
+      "Thuat_toan": "Agglomerative (Ward)",
+      "Silhouette": 0.2519404486205477,
+      "Davies_Bouldin": 1.3445328533363345,
+      "Calinski_Harabasz": 856.6404097172053
+    },
+    {
+      "Thuat_toan": "Gaussian Mixture (GMM)",
+      "Silhouette": 0.12327317938164067,
+      "Davies_Bouldin": 1.8648775135099438,
+      "Calinski_Harabasz": 609.2670159454075
+    }
+  ],
+  "c3_ari_seeds_mean": 0.9168327418468843,
+  "c3_ari_km_agg": 0.39567331708026926,
+  "c3_ari_km_gmm": 0.14953707362043173,
+  "c3_cluster_profile": [
+    {
+      "cluster": 0,
+      "So_ho": 988,
+      "Ty_le_ho_pct": 40.11,
+      "Ty_le_doanh_thu_pct": 72.9,
+      "Recency_med": 2.0,
+      "Frequency_med": 89.0,
+      "Monetary_med": 2800.69,
+      "Fresh_Share_med": 19.86,
+      "Monetary_mean": 3422.88
+    },
+    {
+      "cluster": 1,
+      "So_ho": 544,
+      "Ty_le_ho_pct": 22.09,
+      "Ty_le_doanh_thu_pct": 15.88,
+      "Recency_med": 8.0,
+      "Frequency_med": 34.0,
+      "Monetary_med": 1099.3,
+      "Fresh_Share_med": 33.3,
+      "Monetary_mean": 1354.27
+    },
+    {
+      "cluster": 2,
+      "So_ho": 645,
+      "Ty_le_ho_pct": 26.19,
+      "Ty_le_doanh_thu_pct": 10.34,
+      "Recency_med": 14.0,
+      "Frequency_med": 24.0,
+      "Monetary_med": 580.86,
+      "Fresh_Share_med": 16.7,
+      "Monetary_mean": 743.44
+    },
+    {
+      "cluster": 3,
+      "So_ho": 286,
+      "Ty_le_ho_pct": 11.61,
+      "Ty_le_doanh_thu_pct": 0.88,
+      "Recency_med": 69.0,
+      "Frequency_med": 5.0,
+      "Monetary_med": 114.26,
+      "Fresh_Share_med": 21.39,
+      "Monetary_mean": 142.98
+    }
+  ],
+  "c4_n_baskets_all": 35337,
+  "c4_n_baskets_multi": 29437,
+  "c4_top5_rules": [
+    {
+      "lhs_str": "CONVENIENT BRKFST/WHLSM SNACKS + FRZN POTATOES",
+      "rhs_str": "FROZEN MEAT",
+      "rhs_dept": "MEAT-PCKGD",
+      "is_meat_cross": true,
+      "support_count": 68,
+      "ant_count": 165,
+      "support": 0.0023100180045520944,
+      "confidence": 0.41212121212121217,
+      "lift": 10.151976670470395
+    },
+    {
+      "lhs_str": "CONDIMENTS/SAUCES + MEAT - SHELF STABLE",
+      "rhs_str": "HOT DOGS",
+      "rhs_dept": "MEAT-PCKGD",
+      "is_meat_cross": true,
+      "support_count": 134,
+      "ant_count": 424,
+      "support": 0.00455209430308795,
+      "confidence": 0.3160377358490566,
+      "lift": 7.6130956057190495
+    },
+    {
+      "lhs_str": "CAT FOOD + CHEESE",
+      "rhs_str": "CAT LITTER",
+      "rhs_dept": "GROCERY",
+      "is_meat_cross": false,
+      "support_count": 79,
+      "ant_count": 298,
+      "support": 0.002683697387641404,
+      "confidence": 0.2651006711409396,
+      "lift": 17.776237941630615
+    },
+    {
+      "lhs_str": "FROZEN",
+      "rhs_str": "REFRIGERATED",
+      "rhs_dept": "NUTRITION",
+      "is_meat_cross": false,
+      "support_count": 91,
+      "ant_count": 221,
+      "support": 0.0030913476237388322,
+      "confidence": 0.411764705882353,
+      "lift": 17.29118066627507
+    },
+    {
+      "lhs_str": "INFANT FORMULA",
+      "rhs_str": "BABY FOODS",
+      "rhs_dept": "DRUG GM",
+      "is_meat_cross": false,
+      "support_count": 81,
+      "ant_count": 248,
+      "support": 0.0027516390936576417,
+      "confidence": 0.32661290322580644,
+      "lift": 16.95679723502304
+    }
+  ],
+  "open_vip_rules": [
+    {
+      "lhs_str": "BAKED BREAD/BUNS/ROLLS + REFRIGERATED",
+      "rhs_str": "FROZEN",
+      "support_count_vip": 43,
+      "confidence": 0.19369369369369369,
+      "lift": 22.78153153153153,
+      "conf_all": NaN,
+      "lift_all": NaN
+    },
+    {
+      "lhs_str": "BAKED BREAD/BUNS/ROLLS + FROZEN",
+      "rhs_str": "REFRIGERATED",
+      "support_count_vip": 43,
+      "confidence": 0.5443037974683544,
+      "lift": 20.4290646062798,
+      "conf_all": NaN,
+      "lift_all": NaN
+    },
+    {
+      "lhs_str": "DIAPERS & DISPOSABLES + TROPICAL FRUIT",
+      "rhs_str": "BABY HBC",
+      "support_count_vip": 46,
+      "confidence": 0.3511450381679389,
+      "lift": 18.64478772214542,
+      "conf_all": NaN,
+      "lift_all": NaN
+    },
+    {
+      "lhs_str": "BUTTER + SUGARS/SWEETNERS",
+      "rhs_str": "FLOUR & MEALS",
+      "support_count_vip": 55,
+      "confidence": 0.3548387096774194,
+      "lift": 18.50099767209844,
+      "conf_all": 0.32286995515695066,
+      "lift_all": 15.920138810645152
+    },
+    {
+      "lhs_str": "CAT FOOD + FRZN MEAT/MEAT DINNERS",
+      "rhs_str": "CAT LITTER",
+      "support_count_vip": 42,
+      "confidence": 0.2896551724137931,
+      "lift": 16.646943573667713,
+      "conf_all": NaN,
+      "lift_all": NaN
+    },
+    {
+      "lhs_str": "SHORTENING/OIL + SUGARS/SWEETNERS",
+      "rhs_str": "FLOUR & MEALS",
+      "support_count_vip": 63,
+      "confidence": 0.31658291457286436,
+      "lift": 16.50637206651816,
+      "conf_all": 0.3018867924528302,
+      "lift_all": 14.885496665718527
+    },
+    {
+      "lhs_str": "BAG SNACKS + CAT FOOD",
+      "rhs_str": "CAT LITTER",
+      "support_count_vip": 53,
+      "confidence": 0.28494623655913975,
+      "lift": 16.376313538611925,
+      "conf_all": NaN,
+      "lift_all": NaN
+    },
+    {
+      "lhs_str": "CAT FOOD + SOUP",
+      "rhs_str": "CAT LITTER",
+      "support_count_vip": 48,
+      "confidence": 0.27906976744186046,
+      "lift": 16.038583509513742,
+      "conf_all": NaN,
+      "lift_all": NaN
+    }
+  ]
+}
